@@ -5,7 +5,14 @@ import erniDev.inicioSesion.auth.dto.RolDto;
 import java.util.List;
 
 public interface RolService {
+
     List<RolDto> listarRoles();
+
     RolDto buscarRol(Long idRol);
-    RolDto guardarRol(RolDto rolDto);
+
+    RolDto modificarRol(Long idRol, RolDto rolDto);
+
+    RolDto registrarRol(RolDto rolDto);
+
+    void eliminarRol(Long idRol);
 }
